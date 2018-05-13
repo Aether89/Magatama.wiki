@@ -42,13 +42,13 @@ Below is the list of valid action and valid object for Feeding a mag
 
 ## = Action =
 
-| ACTION | ALT |
-| ----   | ---   |
+| Action | ALT   |
+| ------ | ----- |
 | feed   | f     |
 
 ## = Object =
 
- | ACTION        | ALT | ALT  |
+ | Object        | ALT | ALT  |
  | ------------- | --- | ---- |
  | Monomate      | mm  |      |
  | Dimate        | dm  |      |
