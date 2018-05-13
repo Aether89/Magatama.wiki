@@ -1,4 +1,4 @@
-Changing Class ( class )
+# Changing Class ( class )
 
 Class allow you to change your character class. It follow the structure Action Object.
 
