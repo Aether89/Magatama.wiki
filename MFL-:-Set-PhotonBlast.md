@@ -12,7 +12,7 @@ pb2 my
 setpb3 none
 ```
 
-As you can clearly see in Example 1 this is not case sensitive.
+As you can clearly see in Example 1 this is not case sensitive and you can mix and match various options.
 
 Also some descriptive option are present so for example you would like to Give Farlla in Slot 2 and Mylla & Youlla in slot 3 you can use the following.
 
