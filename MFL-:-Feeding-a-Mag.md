@@ -33,8 +33,9 @@ Feed mf 2
 
 Please take note that it is not case sensitive as demonstrated with Example 3 when compared to Example 1
 
-To reduce chance of crashing if no arguments is entered, MFL will presume the value 1.
-If a non numerical value is entered it will be converted to it ASCII value;However, if it more than one character longs only the first character will be considered.
+>To reduce chance of crashing if no arguments is entered, MFL will presume the value 1. 
+
+>If a non numerical value is entered it will be converted to it ASCII value;However, if it more than one character longs only the first character will be considered.
 
 
 
