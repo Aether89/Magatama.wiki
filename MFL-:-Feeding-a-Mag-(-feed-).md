@@ -40,13 +40,11 @@ If a non numerical value is entered it will be converted to it ASCII value;Howev
 
 Below is the list of valid action and valid object for Feeding a mag
 
-## = Action =
+## = References =
 
-| Action | ALT   |
-| ------ | ----- |
-| feed   | f     |
-
-## = Object =
+ | Action | ALT   |
+ | ------ | ----- |
+ | feed   | f     |
 
  | Object        | ALT | ALT  |
  | ------------- | --- | ---- |
