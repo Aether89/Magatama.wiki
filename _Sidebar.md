@@ -1,2 +1,3 @@
 # MFL
-[Feeding a Mag](github.com/Aether89/Magatama/wiki/MFL-:-Feeding-a-Mag-(-feed-))
+* [Feeding a Mag](https://github.com/Aether89/Magatama/wiki/MFL-:-Feeding-a-Mag)
+* [Changing Class](https://github.com/Aether89/Magatama/wiki/MFL-:-Changing-Class)
