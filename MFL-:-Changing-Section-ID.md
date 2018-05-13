@@ -3,6 +3,7 @@
 secid allow you to change your character SectionID. It follow the structure Action Object.
 
 If you like to change your SectionID to Yellowboze you would use the following
+
 **Example 1**
 
 ```SecID Yellowboze``` 
