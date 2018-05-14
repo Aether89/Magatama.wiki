@@ -47,17 +47,17 @@ Below is the list of valid action and valid object for Feeding a mag
  | ------ | ----- |
  | feed   | f     |
 
- | Object        | ALT | ALT  |
- | ------------- | --- | ---- |
- | Monomate      | mm  |      |
- | Dimate        | dm  |      |
- | Trimate       | tm  |      |
- | Monofluid     | mf  |      |
- | Difluid       | df  |      |
- | Trifluid      | tf  |      |
- | Antidote      | ad  |      |
- | Antiparalysis | ap  |      |
- | SolAtomizer   | sa  | Sol  |
- | MoonAtomizer  | ma  | Moon |
- | StarAtomizer  | st  | Star |
+ | Object        | ALT | ALT   |
+ | ------------- | --- | ----- |
+ | Monomate      | mm  |       |
+ | Dimate        | dm  |       |
+ | Trimate       | tm  |       |
+ | Monofluid     | mf  |       |
+ | Difluid       | df  |       |
+ | Trifluid      | tf  |       |
+ | Antidote      | ad  | Antid |
+ | Antiparalysis | ap  | Antip |
+ | SolAtomizer   | sa  | Sol   |
+ | MoonAtomizer  | ma  | Moon  |
+ | StarAtomizer  | st  | Star  |
 
