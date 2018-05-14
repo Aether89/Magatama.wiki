@@ -34,12 +34,12 @@ Below is the list of valid action and valid object for Changing the Photon Blast
  | SetPB2 | pb2 |
  | SetPB3 | pb3 |
 
- | Object | Alt | Alt    | Alt   | Alt |
- | ------ | --- |--------| ----- | --- |
- | none   | na  |        |       |     |
- | Farlla | fl  | spin   |       |     |
- | Estlla | el  | line   |       |     |
- | Leilla | ll  | health | resta |     |
- | Golla  | gl  | focus  |       |     |
- | Pilla  | pl  | aerial |       |
- | Mylla  | my  | twin   | buff  | sd  |
+ | Object | Alt | Alt    | Alt   | Alt | Alt    |
+ | ------ | --- |--------| ----- | --- | ------ |
+ | none   | na  |        |       |     |        |
+ | Farlla | fl  | spin   |       |     |        |
+ | Estlla | el  | line   |       |     |        |
+ | Leilla | ll  | health | resta |     |        |
+ | Golla  | gl  | focus  |       |     |        |
+ | Pilla  | pl  | aerial |       |     |        |
+ | Mylla  | my  | twin   | buff  | sd  | youlla |
