@@ -37,7 +37,6 @@ Below is the list of valid action and valid object for Changing Class
  | Action | Alt |
  | ------ | --- |
  | Class  | c   |
- | ------ | --- |
 
  | Object    | Alt | Alt  |
  | --------- | --- | ---- |
