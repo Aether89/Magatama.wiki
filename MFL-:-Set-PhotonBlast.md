@@ -31,7 +31,7 @@ Below is the list of valid action and valid object for Changing the Photon Blast
  | Action | Alt |
  | ------ | --- |
  | SetPB1 | pb1 |
- | SetPB2 | pb1 |
+ | SetPB2 | pb2 |
  | SetPB3 | pb3 |
 
  | Object | Alt | Alt    | Alt   | Alt |
