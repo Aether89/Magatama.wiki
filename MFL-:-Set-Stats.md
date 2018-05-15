@@ -1,14 +1,15 @@
 # Set Stats ( Set Stats )
 
-Set Stats allow you add set your mag stats to a specific level. It follow the structure Action Object Argument Argument.
+Set Stats allow you add set your mag stats to a specific level. It follow the structure Action Object Argument Argument.The first argument is which level you want to set the stats and the second is used by DEF,POW,DEX and MIND to set the progress bar to the specified amount.
 
-If you like to set your Mag IQ to 10 and DEF to 1 with 50 progress you can use the following
+If you like to set your Mag Synchro to 80 and POW to 7 with 77 progress and DEX to 3 you can use the following
 
 **Example 1**
 
 ```
-Set IQ 10
-s def 1 50
+Set Syncro80
+s pow 7 77
+s dx 3
 ```
 
 As you can clearly see in Example 1 this is not case sensitive and you can mix and match various options.
@@ -25,11 +26,11 @@ Below is the list of valid action and valid object for Changing Class
  | ------ | --- |
  | set    | s   |
 
- | Object  | Alt  | Alt     |
- | ------- | ---- | ------- |
- | IQ      | i    |         |
- | Synchro | sync | synchro |
- | Def     | def  | df      |
- | Pow     | pow  | pw      |
- | Dex     | dex  | dx      |
- | Mind    | mind | md      |
+ | Object  | Alt  | Alt |
+ | ------- | ---- | --- |
+ | IQ      | i    |     |
+ | Synchro | sync | sc  |
+ | Def     | df   |     |
+ | Pow     | pw   |     |
+ | Dex     | dx   |     |
+ | Mind    | md   |     |
