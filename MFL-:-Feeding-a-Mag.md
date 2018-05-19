@@ -1,4 +1,3 @@
-
 # FEED a Mag ( feed )
 
 Feed said it in it name it allow you to type how many of an items you want to feed to your mag. it follow the structure Action Object Argument, in this case Argument is always a numerical value.
