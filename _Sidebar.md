@@ -7,3 +7,4 @@
 * [Set PhotonBlast](https://github.com/Aether89/Magatama/wiki/MFL-:-Set-PhotonBlast)
 * [Set Stats](https://github.com/Aether89/Magatama/wiki/MFL-:-Set-Stats)
 * [Add Stats](https://github.com/Aether89/Magatama/wiki/MFL-:-Add-Stats)
+* [Changing a Mag Form](https://github.com/Aether89/Magatama/wiki/MFL-:-Changing-a-Mag-Form)
