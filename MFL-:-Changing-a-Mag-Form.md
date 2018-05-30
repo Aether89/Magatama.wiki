@@ -2,7 +2,7 @@
 
 Set Mag allow you change your mag to the specified form. It follow the structure Action Object.
 
-The particularity of setmag is that the object is the name of the mag in Magata or it Magatama ID.
+The particularity of setmag is that the object is the name of the mag in Magatama or it Magatama ID.
 
 If you like to change your mag to a Sato you can use the following command
 
@@ -38,4 +38,4 @@ Below is the list of valid action and valid object for Changing Class
 
  | Object        | Alt        |
  | ------------- | ---------- |
- | Magatama Name | Magatam ID |
+ | Magatama Name | Magatama ID |
